@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz dos Personagens</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Quiz dos Personagens</h1>
+    <form>
+        <p>Pergunta 1: Qual é o seu passatempo favorito?</p>
+        <input type="radio" name="q1" value="a"> Treinar com armas<br>
+        <input type="radio" name="q1" value="b"> Competir em batalhas justas<br>
+        <input type="radio" name="q1" value="c"> Estudar feitiços antigos<br>
+        
+        <p>Pergunta 2: Qual dessas qualidades você mais valoriza?</p>
+        <input type="radio" name="q2" value="a"> Coragem<br>
+        <input type="radio" name="q2" value="b"> Honra<br>
+        <input type="radio" name="q2" value="c"> Sabedoria<br>
+        
+        <p>Pergunta 3: Onde você preferiria viver?</p>
+        <input type="radio" name="q3" value="a"> Um castelo antigo<br>
+        <input type="radio" name="q3" value="b"> Um campo de treinamento<br>
+        <input type="radio" name="q3" value="c"> Uma torre mágica<br>
+        
+        <p>Pergunta 4: Qual arma você escolheria?</p>
+        <input type="radio" name="q4" value="a"> Espada<br>
+        <input type="radio" name="q4" value="b"> Lança<br>
+        <input type="radio" name="q4" value="c"> Cajado mágico<br>
+        
+        <p>Pergunta 5: Se tivesse um poder, qual seria?</p>
+        <input type="radio" name="q5" value="a"> Força sobre-humana<br>
+        <input type="radio" name="q5" value="b"> Velocidade em combate<br>
+        <input type="radio" name="q5" value="c"> Magia sombria<br>
+        
+        <p>Pergunta 6: Qual desses animais seria seu companheiro?</p>
+        <input type="radio" name="q6" value="a"> Dragão<br>
+        <input type="radio" name="q6" value="b"> Lobo<br>
+        <input type="radio" name="q6" value="c"> Corvo<br>
+        
+        <p>Pergunta 7: Como você enfrenta os problemas?</p>
+        <input type="radio" name="q7" value="a"> Lutando de frente<br>
+        <input type="radio" name="q7" value="b"> Com disciplina e tática<br>
+        <input type="radio" name="q7" value="c"> Usando magia e estratégia<br>
+        
+        <p>Pergunta 8: Qual destes lugares você protegeria primeiro?</p>
+        <input type="radio" name="q8" value="a"> O reino<br>
+        <input type="radio" name="q8" value="b"> O campo de batalha<br>
+        <input type="radio" name="q8" value="c"> Os segredos mágicos<br>
+        
+        <p>Pergunta 9: Como você lida com aliados?</p>
+        <input type="radio" name="q9" value="a"> Liderando com firmeza<br>
+        <input type="radio" name="q9" value="b"> Trabalhando em equipe<br>
+        <input type="radio" name="q9" value="c"> Mantendo distância<br>
+        
+        <p>Pergunta 10: Qual é o seu maior objetivo?</p>
+        <input type="radio" name="q10" value="a"> Proteger todos<br>
+        <input type="radio" name="q10" value="b"> Ser lembrado como herói<br>
+        <input type="radio" name="q10" value="c"> Buscar poder e conhecimento<br>
+        
+        <br>
+        <input type="submit" value="Enviar">
+    </form>
+    <div id="resultado" style="display: none; text-align: center; margin-top: 30px;">
+        <h2>Você seria:</h2>
+        <h3 id="nome-personagem"></h3>
+        <p id="descricao-personagem"></p>
+        <img id="imagem-personagem" src="" alt="Imagem do personagem" style="max-width: 200px; border-radius: 8px;"><br><br>
+        <p id="pontuacao-personagem"></p>
+        <button onclick="location.reload()">Refazer Quiz</button>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
